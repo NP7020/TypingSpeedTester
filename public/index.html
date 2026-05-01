@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Typing Speed Tester</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Typing Speed Tester</h1>
+      <p>Type the paragraph before time ends; accuracy, speed, and score are shown.</p>
+    </header>
+
+    <section class="controls">
+      <div class="timer-options">
+        <label><input type="radio" name="duration" value="30" checked /> 30s</label>
+        <label><input type="radio" name="duration" value="45" /> 45s</label>
+        <label><input type="radio" name="duration" value="60" /> 60s</label>
+        <label><input type="radio" name="duration" value="120" /> 2m</label>
+        <label><input type="radio" name="duration" value="180" /> 3m</label>
+      </div>
+      <div class="custom-time">
+        <label for="customSeconds">Custom time (seconds)</label>
+        <input id="customSeconds" type="number" min="5" max="600" value="30" />
+      </div>
+      <div class="action-buttons">
+        <button id="startBtn" class="primary" type="button">Start</button>
+        <button id="stopBtn" class="secondary" type="button" disabled>Stop</button>
+        <button id="resetBtn" class="secondary" type="button" disabled>Reset</button>
+      </div>
+    </section>
+
+    <section class="status-panel">
+      <div class="status-card">
+        <span>Time Left</span>
+        <strong id="timerValue">30</strong>
+      </div>
+      <div class="status-card">
+        <span>Accuracy</span>
+        <strong id="accuracyValue">0%</strong>
+      </div>
+      <div class="status-card">
+        <span>Speed</span>
+        <strong id="speedValue">0 WPM</strong>
+      </div>
+      <div class="status-card">
+        <span>Score</span>
+        <strong id="scoreValue">0</strong>
+      </div>
+    </section>
+
+    <section class="paragraph-panel">
+      <h2>Paragraph</h2>
+      <div id="targetText" class="target-text"></div>
+    </section>
+
+    <section class="typing-panel">
+      <h2>Your typing</h2>
+      <textarea id="typingArea" placeholder="Start typing here..." disabled></textarea>
+      <div id="results" class="results hidden"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

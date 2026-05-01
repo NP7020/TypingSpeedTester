@@ -1,0 +1,15 @@
+{
+  "name": "typing-speed-tester",
+  "version": "1.0.0",
+  "description": "Real-time typing speed test with accuracy and WPM metrics",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "rm -rf node_modules && npm install && node server.js"
+  },
+  "author": "iamneo",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.17.1",
+    "puppeteer": "^19.4.0"
+  }
+}
